@@ -1,0 +1,10 @@
+services:
+  entrada:
+    build: ./entrada
+    ports:
+      - "5000:5000"
+    depends_on:
+      - procesador
+
+  procesador:
+    build: ./procesador
